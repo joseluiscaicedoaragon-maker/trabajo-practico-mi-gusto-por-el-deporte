@@ -1,0 +1,171 @@
+/* Desplazamiento suave al hacer clic en el menú */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Estilos generales y reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Contenedor central para que el texto no quede pegado a los bordes */
+.contenedor {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* --- ENCABEZADO Y NAVEGACIÓN --- */
+header {
+    background-color: #1e293b;
+    color: #ffffff;
+    padding: 20px 0;
+    position: sticky; /* Mantiene el menú visible arriba al bajar */
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+header .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    font-size: 1.5rem;
+    color: #38bdf8;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* 4. INTERACTIVIDAD BÁSICA: Efecto Hover en el menú */
+nav a:hover {
+    background-color: #38bdf8;
+    color: #1e293b;
+}
+
+/* --- SECCIÓN BIENVENIDA --- */
+.bienvenida {
+    background-color: #0f172a;
+    color: #ffffff;
+    text-align: center;
+    padding: 60px 20px;
+    margin-bottom: 30px;
+}
+
+.bienvenida h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.bienvenida p {
+    max-width: 650px;
+    margin: 0 auto 25px auto;
+    color: #cbd5e1;
+}
+
+/* --- TARJETAS DE CONTENIDO --- */
+.tarjeta {
+    background-color: #ffffff;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    border-left: 5px solid #38bdf8; /* Detalle visual de resaltado */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: transform 0.2s;
+}
+
+/* Resaltado sutil al pasar el mouse por encima de una sección */
+.tarjeta:hover {
+    transform: translateY(-3px);
+}
+
+.tarjeta h2 {
+    color: #1e293b;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 8px;
+}
+
+.tarjeta p {
+    margin-bottom: 12px;
+}
+
+/* --- BOTONES --- */
+.boton {
+    display: inline-block;
+    background-color: #38bdf8;
+    color: #0f172a;
+    padding: 10px 22px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.boton:hover {
+    background-color: #0284c7;
+    color: #ffffff;
+}
+
+/* --- FORMULARIO DE CONTACTO --- */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.formulario label {
+    font-weight: bold;
+    color: #1e293b;
+}
+
+.formulario input,
+.formulario textarea {
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.formulario input:focus,
+.formulario textarea:focus {
+    outline: none;
+    border-color: #38bdf8;
+}
+
+/* --- PIE DE PÁGINA --- */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1e293b;
+    color: #94a3b8;
+    margin-top: 40px;
+}

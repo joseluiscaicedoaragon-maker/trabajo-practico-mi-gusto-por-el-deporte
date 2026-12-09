@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Gusto por el deporte </title>
+    <!-- Conectamos nuestra hoja de estilos externa -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- 1. PÁGINA DE INICIO: Encabezado y Navegación -->
+    <header id="inicio">
+        <div class="contenedor">
+            <h1>Ejercicio  & Bienestar</h1>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#sobre-mi">Sobre Mí</a></li>
+                    <li><a href="#biografia">Biografía</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Bienvenida principal -->
+    <section class="bienvenida">
+        <div class="contenedor">
+            <h2>Bienvenido a mi espacio personal</h2>
+            <p>Este sitio web tiene como propósito compartir mi pasión por el entrenamiento físico, la disciplina diaria y el bienestar integral. Aquí encontrarás un poco sobre mí </p>
+            <a href="#sobre-mi" class="boton">Conoce más</a>
+        </div>
+    </section>
+
+    <!-- 2. SECCIONES ADICIONALES -->
+    <main class="contenedor">
+
+        <!-- Sección Sobre Mí -->
+        <section id="sobre-mi" class="tarjeta">
+            <h2>Sobre Mí</h2>
+            <p>Hola, soy un apasionado por el deporte, la tecnología y el aprendizaje continuo. Elegí este tema porque creo que mantener un cuerpo activo mejora directamente nuestra concentración y rendimiento en cualquier meta que nos propongamos, incluyendo el desarrollo web.</p>
+        </section>
+
+        <!-- Sección Biografía / Hitos (Máximo 2 párrafos) -->
+        <section id="biografia" class="tarjeta">
+            <h2>Mi Historia e Hitos</h2>
+            <p>Mi interés por el mundo del ejercicio y los deportes  comenzó hace unos años cuando Veía a  mi Papá jugar futbol en las tardes con sus amigos, fue creciendo ese deseo más en el deporte en la secundaria, me gustaba mucho la posición de portero en ese entonces; gracias al deporte viví momentos inolvidables con amigos y familiares  , Desde que empece con el técnico decidi mejorar mi condición física y entender cómo funcionan los entrenamientos de fuerza. Con el tiempo, este pasatiempo se convirtió en parte fundamental de mi rutina diaria y de mi entorno laboral.</p>
+            <p>Actualmente combino mi trabajo con el ámbito deportivo con mis estudios técnicos, buscando siempre unir la disciplina física con las herramientas digitales para crear proyectos útiles y bien estructurados.</p>
+        </section>
+
+        <!-- Sección Contacto -->
+        <section id="contacto" class="tarjeta">
+            <h2>Contacto</h2>
+            <p>¿Tienes alguna duda o quieres compartir consejos de entrenamiento? Escríbeme:</p>
+            
+            <form action="#" method="post" class="formulario">
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+                <button type="submit" class="boton">Enviar Mensaje</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>© 2026 - Creado por [Tu Nombre Aquí] | Trabajo Práctico N°1</p>
+    </footer>
+
+</body>
+</html>
